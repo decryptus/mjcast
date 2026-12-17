@@ -2,13 +2,13 @@
 
 This version requires Python 2 and is not compatible with Python 3. Python 2 is
 end-of-life; a Python 3 port is planned, not yet available. See the
-[porting plan](docs/python3-port.md) for progress and validation criteria.
+[porting plan](https://github.com/decryptus/mjcast/blob/master/docs/python3-port.md) for progress and validation criteria.
 
 Streaming MJPEG screenshots.
 
 We created this project for streaming monitoring with Raspberry.
 Raspberry was slow when we loaded web pages with many graphics,
-so we decide to display screenshots with MJPEG procotol.
+so we decide to display screenshots with MJPEG protocol.
 
 Installation on Debian
 ======================
